@@ -7,7 +7,7 @@ This plugin is intended to be used for the Savage Realms remake, created by Apal
 There are multiple sections of this plugin.
 
 1) Custom Bosses
-In an attempt to replicate the old Savage Realm's bosses, I have used NMS to override the default mob behaviour and insert my own. This allows for great control over how a mob can function. The limitations of this are that it requires knowledge of NMS, it requires updates whenever NMS updates, and it requires a lot of code. ![Image of Twiggy, the first custom boss created](https://imgur.com/a/HGjPbJ3). 
+In an attempt to replicate the old Savage Realm's bosses, I have used NMS to override the default mob behaviour and insert my own. This allows for great control over how a mob can function. The limitations of this are that it requires knowledge of NMS, it requires updates whenever NMS updates, and it requires a lot of code. ![Image of Twiggy, the first custom boss created](https://imgur.com/wKkXEUZ). 
 
 2) Custom Mobs
 After realising that these custom bosses were not scalable to mass-produce, I decided to take a new approach. This has led me to create custom mobs. A much less customisable version of Custom Bosses, but allows for quick creation of them in the bosses.yml file. ![As seen here](https://imgur.com/a/BkR4MbY). These custom mobs have precoded generic abilities that can have custom parameters to give the mobs uniqueness. To spawn these custom mobs, all you do is place a mob spawner (of any type) and place a sign under it referring to a custom mob. ![Image of the Corrupted Paladin's, the first custom mob created](https://imgur.com/a/QVrkvHn). These are designed to be placed throughout the RPG world (or PVP world). They can drop vanilla items. ![Example of Berserker mob](https://imgur.com/a/mTGBMFc)
