@@ -1,4 +1,4 @@
-# Welcome to the SavageBosses!
+# Welcome to SavageBosses!
 
 This is an attempt of replicating and improving the original Savage Realms SRQuests plugin. Credits to Acidsin and Cr0ssVtW (and others) for their work on the original plugin.
 
