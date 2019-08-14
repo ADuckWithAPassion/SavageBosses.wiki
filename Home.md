@@ -2,7 +2,7 @@
 
 This is an attempt of replicating and improving the original Savage Realms SRQuests plugin. Credits to Acidsin and Cr0ssVtW (and others) for their work on the original plugin.
 
-This plugin is intended to be used for the Savage Realms remake, created by Apallo123. Subsequently, its dependencies include SavageClasses (recoded by Apallo123) and SavageQuests (recoded by me).
+This plugin is intended to be used for the Savage Realms remake, created by Apallo123. Subsequently, its dependencies include SavageClasses (recoded by Apallo123/TahPie) and SavageQuests (recoded by me).
 
 There are multiple sections of this plugin.
 
